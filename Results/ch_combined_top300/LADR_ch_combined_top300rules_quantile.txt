@@ -1,0 +1,213 @@
+Method: quantile, Parameter: 0.05
+Thresholds : [10.23 12.86 13.99 15.4  16.95 18.29 19.3  19.9  20.6  21.6  22.16 22.9
+ 23.5  24.41 26.4  28.7  31.66 35.04 43.7 ]
+Thresholds : [10.23 12.86 13.99 15.4  16.95 18.29 19.3  19.9  20.6  21.6  22.16 22.9
+ 23.5  24.41 26.4  28.7  31.66 35.04 43.7 ]
+Thresholds : [10.21 12.74 14.02 15.12 17.12 17.83 18.6  19.4  19.79 20.15 20.86 21.46
+ 22.73 23.54 24.08 25.   28.1  30.7  35.4 ]
+Found 2 rule files.
+Total unique rules loaded: 591
+Binary pattern feature matrix shape: (404, 591)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 586
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 517
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 415
+After preprocessing, Binary pattern feature matrix shape: (404, 415)
+
+R² scores for each fold: [0.4934415156097274, 0.6434229761025869, 0.7233557132111336, 0.7637798558625047, 0.6410116504796997, 0.6361360409419811, 0.4163770744668066, 0.7948052931555353, 0.6542212304674373, 0.5398181597022671]
+
+Average MSE: 29.28260003738913
+Average MAE: 3.7629136179228326
+Average R²: 0.6306369509999679
+
+Best MSE: 23.09025631033871
+Best MAE: 3.3871120116860682
+Best R²: 0.7948052931555353
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 591)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 415)
+
+Test Set Performance:
+MSE: 32.82911326476307
+MAE: 3.5881096902590937
+R²: 0.5523330196535507
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.1
+Thresholds : [12.86 15.4  18.29 19.9  21.6  22.9  24.41 28.7  35.04]
+Thresholds : [12.86 15.4  18.29 19.9  21.6  22.9  24.41 28.7  35.04]
+Thresholds : [12.74 15.12 17.83 19.4  20.15 21.46 23.54 25.   30.7 ]
+Found 2 rule files.
+Total unique rules loaded: 596
+Binary pattern feature matrix shape: (404, 596)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 594
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 506
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 380
+After preprocessing, Binary pattern feature matrix shape: (404, 380)
+
+R² scores for each fold: [0.7272438945927959, 0.7000688283907868, 0.7852446572356067, 0.8407213389852941, 0.857252104622008, 0.5175728290513733, 0.5447657695071947, 0.8616437374661229, 0.7849309847743369, 0.4427683998407742]
+
+Average MSE: 22.594133542535367
+Average MAE: 3.2742403759954533
+Average R²: 0.7062212544466293
+
+Best MSE: 14.757492775521559
+Best MAE: 2.718507066913541
+Best R²: 0.8616437374661229
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 596)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 380)
+
+Test Set Performance:
+MSE: 24.908140955724676
+MAE: 3.1580381789392895
+R²: 0.6603456158634243
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.2
+Thresholds : [15.4 19.9 22.9 28.7]
+Thresholds : [15.4 19.9 22.9 28.7]
+Thresholds : [15.12 19.4  21.46 25.  ]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 599
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 506
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 364
+After preprocessing, Binary pattern feature matrix shape: (404, 364)
+
+R² scores for each fold: [0.16273860258309591, 0.5816043744045907, 0.7972122970745306, 0.7444699005577002, 0.6564173781654339, 0.31184558710895605, 0.6096967635116733, 0.8405432083638907, 0.5289410122081316, 0.5461882009045793]
+
+Average MSE: 32.98410934182351
+Average MAE: 3.6230182287666546
+Average R²: 0.5779657324882582
+
+Best MSE: 18.943092982434564
+Best MAE: 2.960413866510327
+Best R²: 0.8405432083638907
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 364)
+
+Test Set Performance:
+MSE: 37.544463792939155
+MAE: 3.76873336048415
+R²: 0.48803317959392434
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.3
+Thresholds : [18.29 22.9  35.04]
+Thresholds : [18.29 22.9  35.04]
+Thresholds : [17.83 21.46 30.7 ]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 599
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 473
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 350
+After preprocessing, Binary pattern feature matrix shape: (404, 350)
+
+R² scores for each fold: [0.7317273857028743, 0.7174800191338357, 0.8505008464858765, 0.897021380216165, 0.8649864209798931, 0.7264429165271822, 0.7463858462795727, 0.8619014594252512, 0.8605766544495912, 0.7738126763119846]
+
+Average MSE: 15.771989029020991
+Average MAE: 2.844490417280757
+Average R²: 0.8030835605512227
+
+Best MSE: 9.566877927721539
+Best MAE: 2.392551863840789
+Best R²: 0.897021380216165
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 350)
+
+Test Set Performance:
+MSE: 15.94152209069863
+MAE: 2.809648946684557
+R²: 0.7826169412827491
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.4
+Thresholds : [19.9 28.7]
+Thresholds : [19.9 28.7]
+Thresholds : [19.4 25. ]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 599
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 466
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 307
+After preprocessing, Binary pattern feature matrix shape: (404, 307)
+
+R² scores for each fold: [0.31286429139614913, 0.6023707284968205, 0.8396135474417644, 0.7827833229961588, 0.7735197377031833, 0.7357204794195238, 0.5336444968577632, 0.8538703956382134, 0.7094997578001534, 0.5163956805909177]
+
+Average MSE: 25.483863085284717
+Average MAE: 3.4600099517959864
+Average R²: 0.6660282438340648
+
+Best MSE: 14.982247148635638
+Best MAE: 2.70314672889725
+Best R²: 0.8538703956382134
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 307)
+
+Test Set Performance:
+MSE: 43.92726931500982
+MAE: 4.3276726178131515
+R²: 0.4009954563645566
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.5
+Thresholds : [21.6]
+Thresholds : [21.6]
+Thresholds : [20.15]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 600
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 248
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 146
+After preprocessing, Binary pattern feature matrix shape: (404, 146)
+
+R² scores for each fold: [0.26128019613980114, 0.5807468883510456, 0.5498676690998618, 0.7187624381286652, 0.4646740270985652, 0.1554255545939326, 0.718811623180043, 0.5740558499114922, 0.8198026668810354, 0.5876387872850262]
+
+Average MSE: 39.32588641212909
+Average MAE: 4.227564624924731
+Average R²: 0.543106570066947
+
+Best MSE: 12.364686000357228
+Best MAE: 2.6885141149422425
+Best R²: 0.8198026668810354
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 146)
+
+Test Set Performance:
+MSE: 31.81974418433503
+MAE: 3.8256203167900735
+R²: 0.5660970590488912
+
+--------------------------------------------------
+

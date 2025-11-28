@@ -1,0 +1,90 @@
+Method: quantile, Parameter: 0.1
+Thresholds : [12.86 15.4  18.29 19.9  21.6  22.9  24.41 28.7  35.04]
+Found 18 rule files.
+Total unique rules loaded: 324152
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19684
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 14016
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 11528
+After preprocessing, Binary pattern feature matrix shape: (506, 11528)
+Average MSE: 19.89645505635227
+Average MAE: 3.328145460192819
+Average R²: 0.7613275117473116
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.2
+Thresholds : [15.4 19.9 22.9 28.7]
+Found 8 rule files.
+Total unique rules loaded: 89542
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19954
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 11321
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 8700
+After preprocessing, Binary pattern feature matrix shape: (506, 8700)
+Average MSE: 29.701279621134443
+Average MAE: 4.086198725288794
+Average R²: 0.6396023794537578
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.3
+Thresholds : [18.29 22.9  35.04]
+Found 6 rule files.
+Total unique rules loaded: 95620
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19982
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 9956
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 7610
+After preprocessing, Binary pattern feature matrix shape: (506, 7610)
+Average MSE: 30.23064870385661
+Average MAE: 4.1434062077507985
+Average R²: 0.6239129761172558
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.4
+Thresholds : [19.9 28.7]
+Found 4 rule files.
+Total unique rules loaded: 21128
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19999
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 9705
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 6504
+After preprocessing, Binary pattern feature matrix shape: (506, 6504)
+Average MSE: 41.526827157858364
+Average MAE: 4.298176656885278
+Average R²: 0.49993575238836396
+
+--------------------------------------------------
+
+Method: quantile, Parameter: 0.5
+Thresholds : [21.6]
+Found 2 rule files.
+Total unique rules loaded: 145171
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19999
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 10189
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 6304
+After preprocessing, Binary pattern feature matrix shape: (506, 6304)
+Average MSE: 43.18701600721515
+Average MAE: 4.521018614502965
+Average R²: 0.4835495466666706
+
+--------------------------------------------------
+

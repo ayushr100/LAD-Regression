@@ -1,0 +1,18 @@
+1. train_test_split.py -> Not required, we use full dataset and test using cross-validation
+
+
+2. binarization on training data -> binarization.py
+
+3. support set on binarized train data -> sneha_support.py
+
+4. adding binary features to suporty set -> preserved_org_bin_cols.py
+
+5. add compliment of all features to support set -> absent_items.py
+
+6. rules making -> main.py (calls fpgrowth.py)
+
+7. weight_support_gen.py -> creates All Weights
+
+8. testing_file_new.py -> creates Outputs/Boston_Housing/ch-value
+
+9. result.py, linplot.py -> for Outputs/Plot

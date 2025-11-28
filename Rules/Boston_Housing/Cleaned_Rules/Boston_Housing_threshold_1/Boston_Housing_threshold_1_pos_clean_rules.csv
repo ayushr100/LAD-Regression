@@ -1,0 +1,360 @@
+rule,normalized_support
+crimcp >= 0.18248 & chascp < 0.5,1.0
+chascp < 0.5,1.0
+crimcp >= 0.18248,1.0
+crimcp < 59.5283 & chascp < 0.5,0.9285714285714286
+crimcp < 59.5283,0.9285714285714286
+crimcp >= 0.18248 & induscp < 26.695,0.9285714285714286
+crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.9285714285714286
+crimcp >= 0.18248 & crimcp < 59.5283,0.9285714285714286
+induscp < 26.695 & chascp < 0.5,0.9285714285714286
+crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.9285714285714286
+induscp < 26.695,0.9285714285714286
+agecp >= 80.1,0.8928571428571429
+agecp >= 80.1 & crimcp >= 0.18248,0.8928571428571429
+agecp >= 80.1 & crimcp >= 0.18248 & chascp < 0.5,0.8928571428571429
+agecp >= 80.1 & chascp < 0.5,0.8928571428571429
+crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.8571428571428571
+induscp < 26.695 & crimcp < 59.5283,0.8571428571428571
+crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.8571428571428571
+induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.8571428571428571
+agecp >= 80.1 & induscp < 26.695,0.8214285714285714
+noxcp >= 0.675 & induscp < 26.695,0.8214285714285714
+agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.8214285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.8214285714285714
+noxcp >= 0.675 & induscp < 26.695 & chascp < 0.5,0.8214285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.8214285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.8214285714285714
+noxcp >= 0.675 & chascp < 0.5,0.8214285714285714
+agecp >= 80.1 & crimcp < 59.5283,0.8214285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & chascp < 0.5,0.8214285714285714
+agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.8214285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283,0.8214285714285714
+noxcp >= 0.675 & crimcp >= 0.18248,0.8214285714285714
+noxcp >= 0.675,0.8214285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & induscp < 26.695,0.8214285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695,0.8214285714285714
+noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.7857142857142857
+noxcp >= 0.675 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.7857142857142857
+noxcp >= 0.675 & crimcp < 59.5283,0.7857142857142857
+crimcp >= 11.36915,0.7857142857142857
+noxcp >= 0.675 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.7857142857142857
+crimcp >= 11.36915 & induscp < 26.695,0.7857142857142857
+crimcp >= 11.36915 & induscp < 26.695 & chascp < 0.5,0.7857142857142857
+crimcp >= 11.36915 & chascp < 0.5,0.7857142857142857
+noxcp >= 0.675 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.7857142857142857
+noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283,0.7857142857142857
+noxcp >= 0.675 & crimcp >= 0.18248 & crimcp < 59.5283,0.7857142857142857
+noxcp >= 0.675 & crimcp < 59.5283 & chascp < 0.5,0.7857142857142857
+rmcp < 6.2275 & chascp < 0.5,0.75
+crimcp >= 0.18248 & rmcp < 6.2275,0.75
+rmcp < 6.2275,0.75
+noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695,0.75
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.75
+noxcp >= 0.675 & agecp >= 80.1 & chascp < 0.5,0.75
+noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.75
+agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.75
+agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.75
+agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.75
+agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.75
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & chascp < 0.5,0.75
+crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.75
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695,0.75
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248,0.75
+noxcp >= 0.675 & agecp >= 80.1,0.75
+crimcp >= 11.36915 & agecp >= 80.1,0.7142857142857143
+crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.7142857142857143
+crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695,0.7142857142857143
+crimcp >= 11.36915 & agecp >= 80.1 & chascp < 0.5,0.7142857142857143
+crimcp >= 11.36915 & crimcp < 59.5283,0.7142857142857143
+rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+crimcp >= 11.36915 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.7142857142857143
+crimcp >= 11.36915 & induscp < 26.695 & crimcp < 59.5283,0.7142857142857143
+crimcp >= 11.36915 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.7142857142857143
+rmcp < 6.2275 & crimcp < 59.5283,0.7142857142857143
+crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283,0.7142857142857143
+crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.6785714285714286
+crimcp >= 11.36915 & noxcp >= 0.675 & induscp < 26.695,0.6785714285714286
+rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6785714285714286
+crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6785714285714286
+crimcp >= 11.36915 & noxcp >= 0.675,0.6785714285714286
+crimcp >= 11.36915 & noxcp >= 0.675 & induscp < 26.695 & chascp < 0.5,0.6785714285714286
+crimcp >= 11.36915 & noxcp >= 0.675 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & agecp >= 80.1 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & agecp >= 80.1,0.6785714285714286
+crimcp >= 13.60015 & induscp < 26.695,0.6785714285714286
+agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695,0.6785714285714286
+crimcp >= 13.60015,0.6785714285714286
+rmcp < 6.2275 & induscp < 26.695,0.6785714285714286
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & induscp < 26.695 & chascp < 0.5,0.6785714285714286
+crimcp >= 13.60015 & chascp < 0.5,0.6785714285714286
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275,0.6785714285714286
+agecp >= 80.1 & rmcp < 6.2275,0.6785714285714286
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+noxcp >= 0.6859999999999999 & chascp < 0.5,0.6428571428571429
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & chascp < 0.5,0.6428571428571429
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.6428571428571429
+noxcp >= 0.6859999999999999 & induscp < 26.695,0.6428571428571429
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & induscp < 26.695,0.6428571428571429
+noxcp >= 0.6859999999999999 & induscp < 26.695 & chascp < 0.5,0.6428571428571429
+noxcp >= 0.6859999999999999,0.6428571428571429
+agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283,0.6428571428571429
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248,0.6428571428571429
+agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1,0.6428571428571429
+crimcp >= 11.36915 & agecp >= 80.1 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695,0.6428571428571429
+rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.6428571428571429
+rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6428571428571429
+crimcp >= 11.36915 & noxcp >= 0.675 & crimcp < 59.5283,0.6428571428571429
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695,0.6071428571428571
+crimcp >= 11.36915 & rmcp < 6.2275 & chascp < 0.5,0.6071428571428571
+crimcp >= 11.36915 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.6071428571428571
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & induscp < 26.695 & crimcp < 59.5283,0.6071428571428571
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275,0.6071428571428571
+noxcp >= 0.675 & rmcp < 6.2275,0.6071428571428571
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.675 & rmcp < 6.2275 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.6071428571428571
+noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695,0.6071428571428571
+noxcp >= 0.6859999999999999 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.6071428571428571
+noxcp >= 0.6859999999999999 & induscp < 26.695 & crimcp < 59.5283,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & crimcp < 59.5283,0.6071428571428571
+noxcp >= 0.6859999999999999 & crimcp < 59.5283,0.6071428571428571
+crimcp >= 13.60015 & crimcp < 59.5283,0.6071428571428571
+crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.6071428571428571
+crimcp >= 13.60015 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & agecp >= 80.1 & crimcp < 59.5283,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & chascp < 0.5,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+crimcp >= 11.36915 & rmcp < 6.2275,0.6071428571428571
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.6071428571428571
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.6071428571428571
+agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & induscp < 26.695,0.6071428571428571
+crimcp >= 11.36915 & rmcp < 6.2275 & induscp < 26.695,0.6071428571428571
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 11.36915 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 11.36915 & rmcp < 6.2275 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5714285714285714
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5714285714285714
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1,0.5714285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & induscp < 26.695,0.5714285714285714
+noxcp >= 0.675 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283,0.5714285714285714
+noxcp >= 0.675 & rmcp < 6.2275 & crimcp < 59.5283,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275,0.5714285714285714
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275,0.5714285714285714
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.5714285714285714
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & induscp < 26.695,0.5714285714285714
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915,0.5714285714285714
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 11.36915 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5714285714285714
+crimcp >= 11.36915 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5714285714285714
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275,0.5357142857142857
+crimcp >= 13.60015 & rmcp < 6.2275,0.5357142857142857
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275,0.5357142857142857
+noxcp >= 0.6859999999999999 & rmcp < 6.2275,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283,0.5357142857142857
+rmcp >= 5.744 & crimcp >= 0.18248 & chascp < 0.5,0.5357142857142857
+rmcp >= 5.744 & chascp < 0.5,0.5357142857142857
+rmcp >= 5.744 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+rmcp >= 5.744 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+rmcp >= 5.744 & crimcp >= 0.18248 & induscp < 26.695,0.5357142857142857
+rmcp >= 5.744 & induscp < 26.695,0.5357142857142857
+rmcp >= 5.744 & crimcp >= 0.18248,0.5357142857142857
+rmcp >= 5.744,0.5357142857142857
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+crimcp >= 13.60015 & rmcp < 6.2275 & chascp < 0.5,0.5357142857142857
+crimcp >= 13.60015 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5357142857142857
+crimcp >= 13.60015 & rmcp < 6.2275 & induscp < 26.695,0.5357142857142857
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & agecp >= 80.1,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & agecp >= 80.1 & induscp < 26.695 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & agecp >= 80.1 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & crimcp < 59.5283 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & induscp < 26.695,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & induscp < 26.695 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 13.60015 & chascp < 0.5,0.5
+crimcp >= 13.60015 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 13.60015 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+crimcp >= 13.60015 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 13.60015 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+crimcp >= 13.60015 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & rmcp < 6.2275,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & rmcp < 6.2275 & chascp < 0.5,0.5
+crimcp >= 13.60015 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275,0.5
+rmcp >= 5.7985,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & rmcp < 6.2275 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 0.18248 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+rmcp >= 5.7985 & crimcp >= 0.18248,0.5
+rmcp >= 5.7985 & induscp < 26.695,0.5
+rmcp >= 5.7985 & crimcp >= 0.18248 & induscp < 26.695,0.5
+rmcp >= 5.7985 & induscp < 26.695 & chascp < 0.5,0.5
+rmcp >= 5.7985 & crimcp >= 0.18248 & induscp < 26.695 & chascp < 0.5,0.5
+rmcp >= 5.7985 & chascp < 0.5,0.5
+rmcp >= 5.7985 & crimcp >= 0.18248 & chascp < 0.5,0.5
+rmcp >= 5.744 & crimcp < 59.5283,0.5
+rmcp >= 5.744 & crimcp >= 0.18248 & crimcp < 59.5283,0.5
+rmcp >= 5.744 & crimcp < 59.5283 & chascp < 0.5,0.5
+rmcp >= 5.744 & crimcp >= 0.18248 & crimcp < 59.5283 & chascp < 0.5,0.5
+rmcp >= 5.744 & induscp < 26.695 & crimcp < 59.5283,0.5
+rmcp >= 5.744 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283,0.5
+rmcp >= 5.744 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+rmcp >= 5.744 & crimcp >= 0.18248 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+rmcp < 5.7985,0.5
+agecp >= 80.1 & rmcp < 5.7985,0.5
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 5.7985,0.5
+agecp >= 80.1 & rmcp < 5.7985 & chascp < 0.5,0.5
+agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 5.7985 & chascp < 0.5,0.5
+crimcp >= 0.18248 & rmcp < 5.7985,0.5
+rmcp < 5.7985 & chascp < 0.5,0.5
+crimcp >= 0.18248 & rmcp < 5.7985 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & rmcp < 6.2275,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & crimcp >= 0.18248 & rmcp < 6.2275,0.5
+noxcp >= 0.6859999999999999 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & agecp >= 80.1 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & crimcp < 59.5283,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & crimcp < 59.5283 & chascp < 0.5,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283,0.5
+crimcp >= 11.36915 & noxcp >= 0.675 & rmcp < 6.2275 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283,0.5
+noxcp >= 0.6859999999999999 & crimcp >= 11.36915 & agecp >= 80.1 & induscp < 26.695 & crimcp < 59.5283 & chascp < 0.5,0.5

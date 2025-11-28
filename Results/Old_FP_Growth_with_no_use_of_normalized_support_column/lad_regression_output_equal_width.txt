@@ -1,0 +1,108 @@
+Method: equal_width, Parameter: 3
+Thresholds : [20. 35.]
+Found 4 rule files.
+Total unique rules loaded: 12944
+Binary pattern feature matrix shape: (506, 12944)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 12943
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 6116
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 5054
+After preprocessing, Binary pattern feature matrix shape: (506, 5054)
+Average MSE: 31.42042004482879
+Average MAE: 3.7617054042763414
+Average R²: 0.6196850174352526
+
+--------------------------------------------------
+
+Method: equal_width, Parameter: 5
+Thresholds : [14. 23. 32. 41.]
+Found 8 rule files.
+Total unique rules loaded: 46011
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19992
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 9132
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 7309
+After preprocessing, Binary pattern feature matrix shape: (506, 7309)
+Average MSE: 29.6769770104499
+Average MAE: 4.040858276796119
+Average R²: 0.6362923915042392
+
+--------------------------------------------------
+
+Method: equal_width, Parameter: 7
+Thresholds : [11.43 17.86 24.29 30.71 37.14 43.57]
+Found 12 rule files.
+Total unique rules loaded: 74704
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 19742
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 7386
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 6080
+After preprocessing, Binary pattern feature matrix shape: (506, 6080)
+Average MSE: 72.71027251470788
+Average MAE: 5.978633672100537
+Average R²: 0.15743275182137975
+
+--------------------------------------------------
+
+Method: equal_width, Parameter: 10
+Thresholds : [ 9.5 14.  18.5 23.  27.5 32.  36.5 41.  45.5]
+Found 18 rule files.
+Total unique rules loaded: 228785
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 13695
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 8092
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 7464
+After preprocessing, Binary pattern feature matrix shape: (506, 7464)
+Average MSE: 20.05386262384762
+Average MAE: 3.308249293490398
+Average R²: 0.7571578504161949
+
+--------------------------------------------------
+
+Method: equal_width, Parameter: 15
+Thresholds : [ 8. 11. 14. 17. 20. 23. 26. 29. 32. 35. 38. 41. 44. 47.]
+Found 28 rule files.
+Total unique rules loaded: 218352
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 14192
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 9632
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 8907
+After preprocessing, Binary pattern feature matrix shape: (506, 8907)
+Average MSE: 12.752819663343702
+Average MAE: 2.597847040637999
+Average R²: 0.8463272602768172
+
+--------------------------------------------------
+
+Method: equal_width, Parameter: 20
+Thresholds : [ 7.25  9.5  11.75 14.   16.25 18.5  20.75 23.   25.25 27.5  29.75 32.
+Found 38 rule files.
+Total unique rules loaded: 599504
+Binary pattern feature matrix shape: (506, 20000)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 17465
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 12106
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 11641
+After preprocessing, Binary pattern feature matrix shape: (506, 11641)
+Average MSE: 15.39151074918666
+Average MAE: 2.8421463262350937
+Average R²: 0.8115964383511727
+
+--------------------------------------------------
+

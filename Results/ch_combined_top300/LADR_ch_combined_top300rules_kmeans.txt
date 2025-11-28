@@ -1,0 +1,680 @@
+Method: kmeans, Parameter: 2
+Thresholds : [27.5]
+Thresholds : [27.5]
+Thresholds : [27.5]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 600
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 374
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 335
+After preprocessing, Binary pattern feature matrix shape: (404, 335)
+
+R² scores for each fold: [0.5598234332101835, 0.47872751828911086, 0.6997886430155196, 0.7711917445597614, 0.6644452377042152, 0.7143309048553712, 0.1380954987120837, 0.7585826229153434, 0.6933534005066004, 0.6227849536047342]
+
+Average MSE: 30.566591382964617
+Average MAE: 3.7697435562597876
+Average R²: 0.6101123957372924
+
+Best MSE: 21.041315374573355
+Best MAE: 3.1767636468596967
+Best R²: 0.7711917445597614
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 335)
+
+Test Set Performance:
+MSE: 29.67034291538294
+MAE: 3.229754786360612
+R²: 0.595406896566111
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 3
+Thresholds : [18.1 31.2]
+Thresholds : [18.1 31.2]
+Thresholds : [17.9 32.4]
+Found 2 rule files.
+Total unique rules loaded: 599
+Binary pattern feature matrix shape: (404, 599)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 598
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 438
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 299
+After preprocessing, Binary pattern feature matrix shape: (404, 299)
+
+R² scores for each fold: [0.7404781656389225, 0.4619647879715981, 0.8386891596635867, 0.8227184621713957, 0.8604653586876579, 0.6648850422811369, 0.27368861251413834, 0.8820406027598703, 0.8609330409768767, 0.7204277957878715]
+
+Average MSE: 21.623746888613205
+Average MAE: 3.1760933933390545
+Average R²: 0.7126291028453056
+
+Best MSE: 9.542423584095186
+Best MAE: 2.4559474430209187
+Best R²: 0.8820406027598703
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 599)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 299)
+
+Test Set Performance:
+MSE: 24.67219340906511
+MAE: 3.277413521985379
+R²: 0.6635630626729492
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 4
+Thresholds : [17.1 26.7 38.7]
+Thresholds : [17.1 26.7 38.7]
+Thresholds : [16.4 25.2 35.4]
+Found 2 rule files.
+Total unique rules loaded: 600
+Binary pattern feature matrix shape: (404, 600)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 599
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 331
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 185
+After preprocessing, Binary pattern feature matrix shape: (404, 185)
+
+R² scores for each fold: [0.6830584261578901, 0.5710364515371162, 0.9149323607822074, 0.7811127921299033, 0.7798530531840383, 0.5980817832140652, 0.786567520026927, 0.9072817095944287, 0.79731121784034, 0.8520817235306606]
+
+Average MSE: 18.77841935377448
+Average MAE: 2.9045429160871206
+Average R²: 0.7671317037997577
+
+Best MSE: 7.946459160253403
+Best MAE: 2.1558615736535347
+Best R²: 0.9149323607822074
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 600)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 185)
+
+Test Set Performance:
+MSE: 18.209151302045832
+MAE: 2.7444773602439643
+R²: 0.751694914440227
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 5
+Thresholds : [15.  21.  28.1 39.8]
+Thresholds : [15.  21.  28.1 39.8]
+Thresholds : [15.2 21.5 27.5 35.4]
+Found 2 rule files.
+Total unique rules loaded: 597
+Binary pattern feature matrix shape: (404, 597)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 594
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 407
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 279
+After preprocessing, Binary pattern feature matrix shape: (404, 279)
+
+R² scores for each fold: [0.7707054823278224, 0.8584992596368444, 0.9107875098507849, 0.8301901100839743, 0.8465906558763547, 0.8259641175775552, 0.8364190166039387, 0.8989201178253801, 0.8919315463699885, 0.7862608127785564]
+
+Average MSE: 12.632481113043218
+Average MAE: 2.6102436047062083
+Average R²: 0.8456268628931201
+
+Best MSE: 7.415384415245971
+Best MAE: 2.2017383722907957
+Best R²: 0.9107875098507849
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 597)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 279)
+
+Test Set Performance:
+MSE: 16.100189596507505
+MAE: 2.6734980195305638
+R²: 0.7804533067480082
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 6
+Thresholds : [11.3 16.8 21.6 28.1 39.8]
+Thresholds : [11.3 16.8 21.6 28.1 39.8]
+Thresholds : [10.9 16.8 21.7 27.5 35.4]
+Found 2 rule files.
+Total unique rules loaded: 595
+Binary pattern feature matrix shape: (404, 595)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 593
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 447
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 273
+After preprocessing, Binary pattern feature matrix shape: (404, 273)
+
+R² scores for each fold: [0.7105337318984091, 0.5305949563752093, 0.8791059797286725, 0.8715912752930334, 0.8348314082017119, 0.35361416879868324, 0.7945147097785233, 0.7792532806309269, 0.8350792987873473, 0.6116667264635941]
+
+Average MSE: 22.79411798936178
+Average MAE: 3.2060836194561753
+Average R²: 0.720078553595611
+
+Best MSE: 11.16331588346301
+Best MAE: 2.25872325958676
+Best R²: 0.8791059797286725
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 595)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 273)
+
+Test Set Performance:
+MSE: 21.541536686311574
+MAE: 3.001792904007665
+R²: 0.7062535743012566
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 7
+Thresholds : [11.  16.3 20.8 25.3 31.7 39.8]
+Thresholds : [11.  16.3 20.8 25.3 31.7 39.8]
+Thresholds : [10.9 16.4 21.2 25.2 30.8 35.4]
+Found 2 rule files.
+Total unique rules loaded: 598
+Binary pattern feature matrix shape: (404, 598)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 596
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 511
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 387
+After preprocessing, Binary pattern feature matrix shape: (404, 387)
+
+R² scores for each fold: [0.8499577892301713, 0.5723004501079465, 0.8377717878792937, 0.8238810907024349, 0.8206412236148473, 0.6001132417495552, 0.7969741417185322, 0.8976507247995271, 0.8761707195286739, 0.8201901238363167]
+
+Average MSE: 17.24814474348152
+Average MAE: 2.838128407398981
+Average R²: 0.78956512931673
+
+Best MSE: 8.496852557009205
+Best MAE: 2.3711934835883604
+Best R²: 0.8976507247995271
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 598)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 387)
+
+Test Set Performance:
+MSE: 21.640190876063166
+MAE: 2.920190454474835
+R²: 0.7049082981474828
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 8
+Thresholds : [11.3 16.8 21.2 25.3 31.7 38.7 46. ]
+Thresholds : [11.3 16.8 21.2 25.3 31.7 38.7 46. ]
+Thresholds : [10.9 15.2 18.9 21.7 25.2 30.8 35.4]
+Found 2 rule files.
+Total unique rules loaded: 594
+Binary pattern feature matrix shape: (404, 594)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 590
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 497
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 356
+After preprocessing, Binary pattern feature matrix shape: (404, 356)
+
+R² scores for each fold: [0.6216247637698556, 0.5459279792943887, 0.8252566405941043, 0.7919431217537297, 0.7910622467274752, 0.5680622775456603, 0.7493306383098322, 0.7630792373652038, 0.8072919098001347, 0.7853444448666664]
+
+Average MSE: 22.858129999144445
+Average MAE: 3.327479983578782
+Average R²: 0.7248923260027051
+
+Best MSE: 13.223142561587007
+Best MAE: 2.587098488202764
+Best R²: 0.8252566405941043
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 594)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 356)
+
+Test Set Performance:
+MSE: 17.30739630345854
+MAE: 2.8544013801825905
+R²: 0.7639914980845737
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 9
+Thresholds : [10.5 14.6 18.1 21.5 25.3 31.7 38.7 46. ]
+Thresholds : [10.5 14.6 18.1 21.5 25.3 31.7 38.7 46. ]
+Thresholds : [ 7.  10.9 15.2 18.9 21.7 25.2 30.8 35.4]
+Found 2 rule files.
+Total unique rules loaded: 594
+Binary pattern feature matrix shape: (404, 594)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 590
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 538
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 393
+After preprocessing, Binary pattern feature matrix shape: (404, 393)
+
+R² scores for each fold: [0.7040737160870453, 0.7021744315791569, 0.8255605881501661, 0.7936393088712668, 0.8284009541286842, 0.7275490938916997, 0.7605302325163695, 0.8064622386772736, 0.7665207018623927, 0.7127502691973896]
+
+Average MSE: 19.46828752005097
+Average MAE: 3.2237809786530085
+Average R²: 0.7627661534961445
+
+Best MSE: 13.009576773490153
+Best MAE: 2.836015707833229
+Best R²: 0.8284009541286842
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 594)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 393)
+
+Test Set Performance:
+MSE: 27.734580087507098
+MAE: 3.108089437568469
+R²: 0.6218035004838969
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 10
+Thresholds : [10.5 15.  18.3 21.5 25.3 29.9 33.8 38.7 46. ]
+Thresholds : [10.5 15.  18.3 21.5 25.3 29.9 33.8 38.7 46. ]
+Thresholds : [ 7.  10.9 15.2 18.9 21.7 25.2 30.8 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 588
+Binary pattern feature matrix shape: (404, 588)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 583
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 478
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 370
+After preprocessing, Binary pattern feature matrix shape: (404, 370)
+
+R² scores for each fold: [0.6602431072709956, 0.6889982588791241, 0.6706141281941612, 0.8205840522294823, 0.8843300308541853, 0.637684180560788, 0.7483102591268802, 0.859613035936611, 0.7750057163692049, 0.7567310076472564]
+
+Average MSE: 20.103950054381308
+Average MAE: 3.265460695550529
+Average R²: 0.7502113777068689
+
+Best MSE: 12.965787345026044
+Best MAE: 2.554797764546545
+Best R²: 0.8843300308541853
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 588)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 370)
+
+Test Set Performance:
+MSE: 26.148114844987727
+MAE: 3.352049529902947
+R²: 0.6434369847274551
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 11
+Thresholds : [10.5 14.6 17.8 20.7 23.  25.3 29.9 33.8 39.8 46. ]
+Thresholds : [10.5 14.6 17.8 20.7 23.  25.3 29.9 33.8 39.8 46. ]
+Thresholds : [ 7.  10.9 15.2 18.9 21.7 25.2 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 588
+Binary pattern feature matrix shape: (404, 588)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 584
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 516
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 395
+After preprocessing, Binary pattern feature matrix shape: (404, 395)
+
+R² scores for each fold: [0.6758585640845017, 0.7950358571473498, 0.7273217609584431, 0.8535412839303638, 0.8936578597675283, 0.7213370099877165, 0.69051300557802, 0.8789370313377525, 0.763449702287753, 0.7309719258150503]
+
+Average MSE: 17.850336837295437
+Average MAE: 3.126096303453732
+Average R²: 0.7730624000894479
+
+Best MSE: 11.920203543333063
+Best MAE: 2.4285429388080373
+Best R²: 0.8936578597675283
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 588)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 395)
+
+Test Set Performance:
+MSE: 27.405007765214663
+MAE: 3.2978805755240392
+R²: 0.6262976409480798
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 12
+Thresholds : [ 9.5 12.8 15.7 18.5 20.8 22.9 25.3 30.1 33.8 39.8 46.7]
+Thresholds : [ 9.5 12.8 15.7 18.5 20.8 22.9 25.3 30.1 33.8 39.8 46.7]
+Thresholds : [ 7.  10.9 15.2 18.5 20.6 22.8 25.2 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 587
+Binary pattern feature matrix shape: (404, 587)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 582
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 473
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 360
+After preprocessing, Binary pattern feature matrix shape: (404, 360)
+
+R² scores for each fold: [0.6791842204229399, 0.7348895246907832, 0.7177875542697829, 0.801637034316121, 0.9071777266188374, 0.826192443839601, 0.740804499242716, 0.7613669158784521, 0.7922432829072955, 0.6738872773575428]
+
+Average MSE: 19.458214946332774
+Average MAE: 3.1616243265003083
+Average R²: 0.7635170479544072
+
+Best MSE: 10.404721868861774
+Best MAE: 2.4359486407549076
+Best R²: 0.9071777266188374
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 587)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 360)
+
+Test Set Performance:
+MSE: 20.73266264771875
+MAE: 3.205941309884392
+R²: 0.7172836071692521
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 13
+Thresholds : [ 9.5 12.7 15.4 18.2 20.7 22.9 25.3 29.1 32.2 35.2 39.8 46. ]
+Thresholds : [ 9.5 12.7 15.4 18.2 20.7 22.9 25.3 29.1 32.2 35.2 39.8 46. ]
+Thresholds : [ 7.  10.9 15.2 17.9 19.7 21.7 23.9 26.5 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 583
+Binary pattern feature matrix shape: (404, 583)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 578
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 498
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 360
+After preprocessing, Binary pattern feature matrix shape: (404, 360)
+
+R² scores for each fold: [0.5049245289716056, 0.3060400254204655, 0.6409732751425484, 0.8568508141085098, 0.7119725538725235, -0.07575727982220681, 0.5518895316289889, 0.75220226316423, 0.31238702964753906, 0.36283380908418583]
+
+Average MSE: 39.92991824680144
+Average MAE: 4.070850426108619
+Average R²: 0.49243165512183895
+
+Best MSE: 13.992673677004039
+Best MAE: 2.846970384575384
+Best R²: 0.8568508141085098
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 583)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 360)
+
+Test Set Performance:
+MSE: 24.827796436303622
+MAE: 3.211856435726059
+R²: 0.6614412162260213
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 14
+Thresholds : [ 9.5 12.3 14.6 16.8 19.1 21.2 23.3 25.3 28.7 31.7 35.2 39.8 46.7]
+Thresholds : [ 9.5 12.3 14.6 16.8 19.1 21.2 23.3 25.3 28.7 31.7 35.2 39.8 46.7]
+Thresholds : [ 7.  10.9 14.2 16.4 18.5 20.3 21.7 24.1 26.5 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 587
+Binary pattern feature matrix shape: (404, 587)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 581
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 492
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 388
+After preprocessing, Binary pattern feature matrix shape: (404, 388)
+
+R² scores for each fold: [0.6588344011019989, 0.5349339145517245, 0.8534754057363527, 0.7847732837085587, 0.8043304810760437, 0.6701367793369584, 0.6615205917985407, 0.8030773021379762, 0.7340264871574922, 0.6112477723038259]
+
+Average MSE: 23.02936794768036
+Average MAE: 3.4123749926074787
+Average R²: 0.7116356418909472
+
+Best MSE: 13.68736354970151
+Best MAE: 2.7747434429552538
+Best R²: 0.8534754057363527
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 587)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 388)
+
+Test Set Performance:
+MSE: 17.676648162043872
+MAE: 2.9037972255711497
+R²: 0.7589562763535732
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 15
+Thresholds : [ 9.5 12.6 15.2 17.8 20.  21.7 23.4 25.3 28.1 31.  33.8 38.7 43.1 46.7]
+Thresholds : [ 9.5 12.6 15.2 17.8 20.  21.7 23.4 25.3 28.1 31.  33.8 38.7 43.1 46.7]
+Thresholds : [ 7.  10.9 14.  15.2 17.4 19.1 20.3 21.7 23.9 26.5 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 578
+Binary pattern feature matrix shape: (404, 578)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 573
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 410
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 307
+After preprocessing, Binary pattern feature matrix shape: (404, 307)
+
+R² scores for each fold: [0.52076180421258, 0.37141991532086915, 0.6387110496766971, 0.8193305724262128, 0.5740060374629974, 0.4221616444617349, 0.7296739414691957, 0.6041968742873438, 0.0531645509113533, 0.19854524155879594]
+
+Average MSE: 41.21255682957363
+Average MAE: 3.9389003206422837
+Average R²: 0.49319716317877804
+
+Best MSE: 14.685893961841728
+Best MAE: 2.9950939631774447
+Best R²: 0.8193305724262128
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 578)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 307)
+
+Test Set Performance:
+MSE: 26.895157793620147
+MAE: 3.526717601765064
+R²: 0.6332500979143307
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 16
+Thresholds : [ 9.5 12.3 14.5 16.5 18.5 20.1 21.6 23.4 25.3 28.4 31.1 33.8 38.7 43.1
+ 46.7]
+Thresholds : [ 9.5 12.3 14.5 16.5 18.5 20.1 21.6 23.4 25.3 28.4 31.1 33.8 38.7 43.1
+ 46.7]
+Thresholds : [ 7.  10.9 14.2 16.1 17.8 19.1 20.3 21.7 23.2 24.4 26.5 29.8 32.4 35.4
+ 43.5]
+Found 2 rule files.
+Total unique rules loaded: 576
+Binary pattern feature matrix shape: (404, 576)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 570
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 470
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 368
+After preprocessing, Binary pattern feature matrix shape: (404, 368)
+
+R² scores for each fold: [0.5607573211563501, 0.6765201565694268, 0.7784544006713772, 0.7813586564613062, 0.7548940020574482, 0.8368124235571128, 0.7366838294010973, 0.6963677835655027, 0.7043167586342459, 0.6705103095342875]
+
+Average MSE: 23.507756740757564
+Average MAE: 3.4454667760826907
+Average R²: 0.7196675641608155
+
+Best MSE: 13.278491501369507
+Best MAE: 2.8068650606666554
+Best R²: 0.8368124235571128
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 576)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 368)
+
+Test Set Performance:
+MSE: 26.717991847409074
+MAE: 3.3357911183122244
+R²: 0.6356659823617996
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 17
+Thresholds : [ 8.8 12.1 14.1 16.  18.  19.7 21.2 22.6 23.9 25.3 28.4 31.2 33.8 37.9
+ 42.3 46.7]
+Thresholds : [ 8.8 12.1 14.1 16.  18.  19.7 21.2 22.6 23.9 25.3 28.4 31.2 33.8 37.9
+ 42.3 46.7]
+Thresholds : [ 7.  10.9 13.6 15.2 17.4 19.1 20.3 21.7 23.2 24.2 25.2 27.5 29.8 32.4
+ 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 570
+Binary pattern feature matrix shape: (404, 570)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 563
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 499
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 378
+After preprocessing, Binary pattern feature matrix shape: (404, 378)
+
+R² scores for each fold: [0.6667517068826198, 0.7402266587224038, 0.7916020246605293, 0.8112081671399191, 0.8362885458917575, 0.7983244993800284, 0.749755998233552, 0.7624925870622716, 0.7420456766738421, 0.7781254757926892]
+
+Average MSE: 19.356902401365964
+Average MAE: 3.208149013221603
+Average R²: 0.7676821340439612
+
+Best MSE: 13.5949042223401
+Best MAE: 2.7880314631104604
+Best R²: 0.8362885458917575
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 570)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 378)
+
+Test Set Performance:
+MSE: 18.41919741302341
+MAE: 3.1080948024652146
+R²: 0.74883066685984
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 18
+Thresholds : [ 9.5 12.5 14.6 16.6 18.2 19.6 20.8 22.3 23.6 25.3 28.1 30.7 33.8 36.5
+ 39.8 44.  46.7]
+Thresholds : [ 9.5 12.5 14.6 16.6 18.2 19.6 20.8 22.3 23.6 25.3 28.1 30.7 33.8 36.5
+ 39.8 44.  46.7]
+Thresholds : [ 5.   7.  10.9 14.2 16.1 17.9 19.1 20.3 21.7 23.2 24.4 25.2 27.5 29.8
+ 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 576
+Binary pattern feature matrix shape: (404, 576)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 571
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 474
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 359
+After preprocessing, Binary pattern feature matrix shape: (404, 359)
+
+R² scores for each fold: [0.6985983204716798, 0.6441159501507198, 0.6980426812891941, 0.6911762359618014, 0.5004269825938101, 0.7075999537665423, 0.4860704219344475, 0.5871381125964308, 0.38352103288158623, 0.6908444921293013]
+
+Average MSE: 33.39434335427193
+Average MAE: 3.7841965484861655
+Average R²: 0.6087534183775513
+
+Best MSE: 19.597365711701663
+Best MAE: 3.0132932203834106
+Best R²: 0.7075999537665423
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 576)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 359)
+
+Test Set Performance:
+MSE: 25.980006416247498
+MAE: 3.4741408483757565
+R²: 0.6457293583306649
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 19
+Thresholds : [ 8.8 12.1 13.9 15.4 17.1 18.7 20.  21.5 23.4 25.3 28.1 30.3 32.2 33.8
+ 36.5 39.8 43.1 46.7]
+Thresholds : [ 8.8 12.1 13.9 15.4 17.1 18.7 20.  21.5 23.4 25.3 28.1 30.3 32.2 33.8
+ 36.5 39.8 43.1 46.7]
+Thresholds : [ 5.   7.  10.2 10.9 13.8 15.2 17.4 19.1 20.3 21.7 23.2 24.2 25.2 27.5
+ 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 569
+Binary pattern feature matrix shape: (404, 569)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 563
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 485
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 376
+After preprocessing, Binary pattern feature matrix shape: (404, 376)
+
+R² scores for each fold: [0.5744669121057775, 0.7552183727959252, 0.7444917848437695, 0.7801702985156497, 0.8870427055394463, 0.6302761234994542, 0.6746911511357945, 0.7220046491379243, 0.643473391325306, 0.5349530245074534]
+
+Average MSE: 24.601857860737457
+Average MAE: 3.4336113252439495
+Average R²: 0.69467884134065
+
+Best MSE: 12.661715654119025
+Best MAE: 2.6523987264996647
+Best R²: 0.8870427055394463
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 569)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 376)
+
+Test Set Performance:
+MSE: 20.682210566215996
+MAE: 3.1141852086878385
+R²: 0.7179715858787707
+
+--------------------------------------------------
+
+Method: kmeans, Parameter: 20
+Thresholds : [ 6.3  9.5 12.3 14.3 16.3 18.2 19.6 20.8 22.4 23.9 25.3 28.1 30.3 32.2
+ 33.8 36.5 39.8 44.  46.7]
+Thresholds : [ 6.3  9.5 12.3 14.3 16.3 18.2 19.6 20.8 22.4 23.9 25.3 28.1 30.3 32.2
+ 33.8 36.5 39.8 44.  46.7]
+Thresholds : [ 5.   7.  10.9 13.1 14.2 15.2 17.8 19.1 20.2 20.9 21.7 23.2 24.4 25.2
+ 28.2 29.8 32.4 35.4 43.5]
+Found 2 rule files.
+Total unique rules loaded: 568
+Binary pattern feature matrix shape: (404, 568)
+Step 1: Removing patterns with low or high support...
+Remaining patterns after support filtering: 562
+Step 2: Removing duplicate patterns...
+Remaining patterns after duplicate removal: 458
+Step 4: Removing perfectly correlated patterns...
+Remaining patterns after redundancy removal: 386
+After preprocessing, Binary pattern feature matrix shape: (404, 386)
+
+R² scores for each fold: [0.5625441717448318, 0.5269022844213045, 0.7761233872810945, 0.8225686239315569, 0.842908278771564, 0.7847994658635066, 0.7359713815298452, 0.7202058699945779, 0.510225489668721, 0.7857630254626713]
+
+Average MSE: 23.929576366679225
+Average MAE: 3.4990109708040924
+Average R²: 0.7068011978669674
+
+Best MSE: 13.580480476940172
+Best MAE: 2.7732016152863834
+Best R²: 0.842908278771564
+
+Test Binary pattern feature matrix shape (before preprocessing): (102, 568)
+Test Binary pattern feature matrix shape (after preprocessing): (102, 386)
+
+Test Set Performance:
+MSE: 16.95956231750312
+MAE: 3.213058869801823
+R²: 0.7687346597075733
+
+--------------------------------------------------
+
